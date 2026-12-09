@@ -1,0 +1,223 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Jan 21 21:32:57 2026
+# Process ID         : 19716
+# Current directory  : D:/TOP_LEVEL_CONTROLLER/top_level_controller/top_level_controller.runs/synth_1
+# Command line       : vivado.exe -log top_level_controller.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_level_controller.tcl
+# Log file           : D:/TOP_LEVEL_CONTROLLER/top_level_controller/top_level_controller.runs/synth_1/top_level_controller.vds
+# Journal file       : D:/TOP_LEVEL_CONTROLLER/top_level_controller/top_level_controller.runs/synth_1\vivado.jou
+# Running On         : DRAGON
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12650H
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 16868 MB
+# Swap memory        : 10737 MB
+# Total Virtual      : 27606 MB
+# Available Virtual  : 9590 MB
+#-----------------------------------------------------------
+source top_level_controller.tcl -notrace
+Command: synth_design -top top_level_controller -part xc7a200tfbg676-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 19988
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1066.473 ; gain = 536.105
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_level_controller' [D:/TOP_LEVEL_CONTROLLER/top_level_controller/top_level_controller.srcs/sources_1/new/top_level_controller.v:23]
+INFO: [Synth 8-6157] synthesizing module 'config_registers' [D:/CONFIGURATION_REGISTERS/config_registers/config_registers.srcs/sources_1/new/config_registers.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'config_registers' (0#1) [D:/CONFIGURATION_REGISTERS/config_registers/config_registers.srcs/sources_1/new/config_registers.v:23]
+INFO: [Synth 8-6157] synthesizing module 'temp_fan_controller' [D:/HomeGaurdX/HomeGaurdX.srcs/sources_1/new/temp_fan_controller.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'temp_fan_controller' (0#1) [D:/HomeGaurdX/HomeGaurdX.srcs/sources_1/new/temp_fan_controller.v:23]
+INFO: [Synth 8-6157] synthesizing module 'light_controller' [D:/LIGHT_CONTROLLER/light_controller/light_controller.srcs/sources_1/new/light_controller.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'light_controller' (0#1) [D:/LIGHT_CONTROLLER/light_controller/light_controller.srcs/sources_1/new/light_controller.v:23]
+INFO: [Synth 8-6157] synthesizing module 'intruder_alert_controller' [D:/INTRIDER_ALERT_CONTROLLER/intruder_alert_control/intruder_alert_control.srcs/sources_1/new/intruder_alert_controller.v:23]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/INTRIDER_ALERT_CONTROLLER/intruder_alert_control/intruder_alert_control.srcs/sources_1/new/intruder_alert_controller.v:65]
+INFO: [Synth 8-6155] done synthesizing module 'intruder_alert_controller' (0#1) [D:/INTRIDER_ALERT_CONTROLLER/intruder_alert_control/intruder_alert_control.srcs/sources_1/new/intruder_alert_controller.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'top_level_controller' (0#1) [D:/TOP_LEVEL_CONTROLLER/top_level_controller/top_level_controller.srcs/sources_1/new/top_level_controller.v:23]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1185.090 ; gain = 654.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1185.090 ; gain = 654.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a200tfbg676-2
+INFO: [Device 21-403] Loading part xc7a200tfbg676-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1185.090 ; gain = 654.723
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'intruder_alert_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              001 |                               00
+                  BUZZER |                              010 |                               01
+                   BLINK |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'intruder_alert_controller'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1185.090 ; gain = 654.723
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 2     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   2 Input    1 Bit        Muxes := 8     
+	   3 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 740 (col length:100)
+BRAMs: 730 (col length: RAMB18 100 RAMB36 50)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:01:03 . Memory (MB): peak = 1414.477 ; gain = 884.109
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:01:03 . Memory (MB): peak = 1421.238 ; gain = 890.871
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:01:03 . Memory (MB): peak = 1421.414 ; gain = 891.047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:25 ; elapsed = 00:01:13 . Memory (MB): peak = 1659.273 ; gain = 1128.906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:26 ; elapsed = 00:01:13 . Memory (MB): peak = 1659.273 ; gain = 1128.906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:26 ; elapsed = 00:01:13 . Memory (MB): peak = 1659.273 ; gain = 1128.906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:26 ; elapsed = 00:01:13 . Memory (MB): peak = 1659.273 ; gain = 1128.906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:26 ; elapsed = 00:01:13 . Memory (MB): peak = 1659.273 ; gain = 1128.906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:26 ; elapsed = 00:01:13 . Memory (MB): peak = 1659.273 ; gain = 1128.906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    10|
+|3     |LUT1   |     1|
+|4     |LUT2   |     3|
+|5     |LUT3   |     3|
+|6     |LUT4   |    17|
+|7     |LUT6   |     8|
+|8     |FDRE   |    54|
+|9     |IBUF   |    36|
+|10    |OBUF   |     4|
++------+-------+------+
+
+Report Instance Areas: 
++------+-------------+--------------------------+------+
+|      |Instance     |Module                    |Cells |
++------+-------------+--------------------------+------+
+|1     |top          |                          |   137|
+|2     |  alert_ctrl |intruder_alert_controller |    60|
+|3     |  cfg        |config_registers          |    16|
+|4     |  fan_ctrl   |temp_fan_controller       |    10|
+|5     |  light_ctrl |light_controller          |    10|
++------+-------------+--------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:26 ; elapsed = 00:01:13 . Memory (MB): peak = 1659.273 ; gain = 1128.906
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:26 ; elapsed = 00:01:13 . Memory (MB): peak = 1659.273 ; gain = 1128.906
+Synthesis Optimization Complete : Time (s): cpu = 00:00:26 ; elapsed = 00:01:13 . Memory (MB): peak = 1659.273 ; gain = 1128.906
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1673.352 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 10 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1794.195 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 91a4986
+INFO: [Common 17-83] Releasing license: Synthesis
+25 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:32 ; elapsed = 00:01:22 . Memory (MB): peak = 1794.195 ; gain = 1269.750
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.025 . Memory (MB): peak = 1794.195 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/TOP_LEVEL_CONTROLLER/top_level_controller/top_level_controller.runs/synth_1/top_level_controller.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file top_level_controller_utilization_synth.rpt -pb top_level_controller_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Jan 21 21:34:26 2026...

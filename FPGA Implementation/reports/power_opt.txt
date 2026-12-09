@@ -1,0 +1,97 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date             : Wed Jan 21 22:34:40 2026
+| Host             : DRAGON running 64-bit major release  (build 9200)
+| Command          : report_power_opt -file {D:/HomeGuardX-VLSI - Digital Smart Home Controller on FPGA/FPGA Implementation/reports/power_opt.txt} -format text -name power_opt_1
+| Design           : top_level_controller
+| Device           : xc7a200tfbg676-2
+| Design State     : Routed
+| Grade            : commercial
+| Process          : typical
+| Characterization : Production
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Power optimization report
+
+Table of Contents
+-----------------
+1. Summary
+2. Recommendations
+3. Hierarchical Information
+3.1 BRAMs
+3.2 SRLs
+3.3 Slice Registers
+3.3.1 User Gated Slice Registers
+3.3.2 Tool Gated Slice Registers
+3.4 XPM URAMs
+
+1. Summary
+----------
+
++---------------------------+-------+------------+------------+----------------+
+| Elements                  | TOTAL | USER GATED | TOOL GATED | % GATED(Total) |
++---------------------------+-------+------------+------------+----------------+
+| Number of BRAMs           | 0     | 0          | 0          | 0.000          |
+| Number of SRLs            | 0     | 0          | 0          | 0.000          |
+| Number of Slice Registers | 54    | 16         | 0          | 29.630         |
+| Number of XPM URAMs       | 0     | 0          | 0          | 0.000          |
++---------------------------+-------+------------+------------+----------------+
+
+
+2. Recommendations
+------------------
+
+No specific recommendations for this design.
+
+3. Hierarchical Information
+---------------------------
+
+3.1 BRAMs
+---------
+
+None
+
+3.2 SRLs
+--------
+
+None
+
+3.3 Slice Registers
+-------------------
+
+3.3.1 User Gated Slice Registers
+--------------------------------
+
++----------------------------+---------+-------------+
+| Cell Name                  | CE Port | CE Net Name |
++----------------------------+---------+-------------+
+| cfg/light_threshold_reg[0] | CE      | cfg/E[0]    |
+| cfg/light_threshold_reg[1] | CE      | cfg/E[0]    |
+| cfg/light_threshold_reg[2] | CE      | cfg/E[0]    |
+| cfg/light_threshold_reg[3] | CE      | cfg/E[0]    |
+| cfg/light_threshold_reg[4] | CE      | cfg/E[0]    |
+| cfg/light_threshold_reg[5] | CE      | cfg/E[0]    |
+| cfg/light_threshold_reg[6] | CE      | cfg/E[0]    |
+| cfg/light_threshold_reg[7] | CE      | cfg/E[0]    |
+| cfg/temp_threshold_reg[0]  | CE      | cfg/E[0]    |
+| cfg/temp_threshold_reg[1]  | CE      | cfg/E[0]    |
+| cfg/temp_threshold_reg[2]  | CE      | cfg/E[0]    |
+| cfg/temp_threshold_reg[3]  | CE      | cfg/E[0]    |
+| cfg/temp_threshold_reg[4]  | CE      | cfg/E[0]    |
+| cfg/temp_threshold_reg[5]  | CE      | cfg/E[0]    |
+| cfg/temp_threshold_reg[6]  | CE      | cfg/E[0]    |
+| cfg/temp_threshold_reg[7]  | CE      | cfg/E[0]    |
++----------------------------+---------+-------------+
+
+
+3.3.2 Tool Gated Slice Registers
+--------------------------------
+
+None
+
+3.4 XPM URAMs
+-------------
+
+None
+
